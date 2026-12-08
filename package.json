@@ -1,0 +1,15 @@
+{
+  "name": "assistant-kit",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Agentic AI kit that can be re-used on any website or app",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vitest": "^4.1.12"
+  }
+}

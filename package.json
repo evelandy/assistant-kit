@@ -5,11 +5,15 @@
   "description": "Agentic AI kit that can be re-used on any website or app",
   "main": "index.js",
   "scripts": {
-    "test": "vitest run"
+    "test": "vitest run",
+    "smoke": "node --env-file=.dev.vars scripts/smoke.js"
   },
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
   }
 }

@@ -1,0 +1,10 @@
+{
+  // Name of the Worker in your Cloudflare account; also part of the workers.dev URL
+  "name": "assistant-kit",
+
+  // The file Cloudflare runs: your fetch handler
+  "main": "src/adapters/cloudflare/worker.js",
+
+  // Locks the Workers runtime behavior to a date, so Cloudflare updates can't change how your code runs
+  "compatibility_date": "2026-12-01"
+}

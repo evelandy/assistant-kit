@@ -6,12 +6,15 @@
   "main": "index.js",
   "scripts": {
     "test": "vitest run",
-    "smoke": "node --env-file=.dev.vars scripts/smoke.js"
+    "smoke": "node --env-file=.dev.vars scripts/smoke.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
   },
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "vitest": "^4.1.12"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.172.1"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.18.0"
